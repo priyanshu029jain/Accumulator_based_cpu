@@ -28,13 +28,13 @@ module ALU(
           data_out = acc_data | data_in;
         XRA :
           data_out = acc_data ^ data_in;
-        default :
-          data_out = acc_data;
       endcase
 
       flag[2] = ~(|data_out); // zero flag
       flag[1] = ^data_out; // odd parity
     end
+    else 
+      data_out = acc_data;
   end
 
 endmodule
