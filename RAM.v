@@ -8,6 +8,11 @@ module RAM (
     //memory array 
     reg [7:0] mem_array [0:255];
     
+      //extract the data from external .mem file
+    initial begin : initilize
+        $readmemh("RAM.mem" , mem_array);
+    end
+
     // write the data_in to RAM memory array 
     always @(posedge clk) begin : write
         if (!rd) begin
