@@ -1,0 +1,17 @@
+ADD = 4'h0, // acc = acc + data
+SUB = 4'h1, //acc = acc - data
+ANA = 4'h2, // acc = acc | data
+ORA = 4'h3, // acc = acc & data
+XRA = 4'h4; // acc = acc ^ data
+LDA = 4'h5; // acc <- mem[addr]
+STA = 4'h6; // mem[addr] <- acc
+HLT = 4'hF; // stop the instruction
+
+lda 55h //555
+add 35h //035
+sub 47h //147
+ana A4h //2A4
+ora 3Fh //33F
+xra B1h //4B1
+sta 00h //600
+HLT //FFF
